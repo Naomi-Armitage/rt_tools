@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+rt_input.txt
+rt_output.json
+output.txt
+rt_import/
+rt_import_backup/
+codex_output/
+convert_output/
+refreshed_rts/
+failed_rts/
+logs/
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rt-tools"
+version = "0.1.0"
+description = "Unified RT batch refresh, web convert, and extraction tools."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0,<3",
+]
+[project.scripts]
+rt-tools = "rt_tools.__main__:main"
+rt-local = "rt_tools.local:main"
+rt-web = "rt_tools.web:main"
